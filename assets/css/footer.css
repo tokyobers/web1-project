@@ -1,0 +1,807 @@
+section.full-box {
+  width: 1300px;
+  height: 1500px;
+  padding: 0 50px;
+  margin: 0 auto;
+  border-radius: 30px;
+  background: linear-gradient(-90deg, #14457f 40%, #07649d, #0178b0);
+}
+section.full-box > div.top-side {
+  display: inline-block;
+  width: 1250px;
+  height: 137px;
+  padding: 72px 0 0;
+}
+/* عکس تکنولایف */
+section.full-box > div.top-side > svg {
+  display: inline-block;
+  width: 174px;
+  height: 66px;
+}
+/* دکمه بازگشتن به بالا */
+section.full-box > div.top-side > div.button > button {
+  display: inline-block;
+  width: 190px;
+  height: 48px;
+  padding: 16px 32px;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  margin: -60px 0 0 0;
+  position: absolute;
+  left: 160px;
+}
+section.full-box > div.top-side > div.button > button > svg {
+  width: 30px;
+  height: 25px;
+  position: absolute;
+  top: 10px;
+  right: 30px;
+}
+/* متن بازگشت به بالا */
+section.full-box > div.top-side > div.button > button > span {
+  width: 80px;
+  height: 29px;
+  font-size: 14px;
+  font-weight: 100;
+  padding: 4px 0 0;
+  color: #253a56;
+  position: absolute;
+  top: 10px;
+  right: 60px;
+}
+/* وسطش */
+section.full-box > div.main-side {
+  width: 1200px;
+  height: 800px;
+  padding-top: 60px;
+  margin-top: 30px;
+  border-top: 1px solid rgb(218, 218, 218);
+}
+section.full-box > div.main-side > div.grid3x6 {
+  width: 1200px;
+  height: 770px;
+}
+/* دسترسی اسان */
+section.full-box > div.main-side > div.grid3x6 > nav.dastrasi-asan {
+  display: inline-block;
+  width: 400px;
+  height: 444px;
+  vertical-align: top;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.dastrasi-asan > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.dastrasi-asan > div.pt10 {
+  width: 400px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box
+  > div.main-side
+  > div.grid3x6
+  > nav.dastrasi-asan
+  > div.pt10
+  > a {
+  display: block;
+  width: 400px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+
+/* پرفروش ترین محصولات */
+section.full-box > div.main-side > div.grid3x6 > nav.pr-porosh-ha {
+  display: inline-block;
+  width: 400px;
+  height: 444px;
+  vertical-align: top;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.pr-porosh-ha > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.pr-porosh-ha > div.pt10 {
+  width: 400px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box
+  > div.main-side
+  > div.grid3x6
+  > nav.pr-porosh-ha
+  > div.pt10
+  > a {
+  display: block;
+  width: 400px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+/* درباره ما */
+section.full-box > div.main-side > div.grid3x6 > nav.about-us {
+  display: inline-block;
+  width: 350px;
+  height: 444px;
+  vertical-align: top;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.about-us > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.about-us > div.pt10 {
+  width: 350px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.about-us > div.pt10 > a {
+  display: block;
+  width: 350px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+/* پیش از خرید */
+section.full-box > div.main-side > div.grid3x6 > nav.before-buying {
+  display: inline-block;
+  width: 400px;
+  height: 444px;
+  vertical-align: top;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.before-buying > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.before-buying > div.pt10 {
+  width: 350px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box
+  > div.main-side
+  > div.grid3x6
+  > nav.before-buying
+  > div.pt10
+  > a {
+  display: block;
+  width: 350px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+/* پس از خرید */
+section.full-box > div.main-side > div.grid3x6 > nav.after-buying {
+  display: inline-block;
+  width: 390px;
+  height: 444px;
+  vertical-align: top;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.after-buying > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.after-buying > div.pt10 {
+  width: 350px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box
+  > div.main-side
+  > div.grid3x6
+  > nav.after-buying
+  > div.pt10
+  > a {
+  display: block;
+  width: 350px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+/* قوانین و مقررات */
+
+section.full-box > div.main-side > div.grid3x6 > nav.rules {
+  display: inline-block;
+  width: 400px;
+  height: 444px;
+  vertical-align: top;
+  padding-right: 10px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.rules > strong {
+  width: 109px;
+  height: 30px;
+  color: white;
+  font-size: 20px;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.rules > div.pt10 {
+  width: 350px;
+  height: 365px;
+  padding: 24px 0 0;
+}
+section.full-box > div.main-side > div.grid3x6 > nav.rules > div.pt10 > a {
+  display: block;
+  width: 350px;
+  height: 34px;
+  color: #f0f0f0;
+  padding: 0 0 12px;
+  font-size: 14px;
+}
+
+/* end side of the site */
+section.full-box > div.end-side1 {
+  width: 100%;
+  height: 240px;
+  padding: 54px 0 0;
+  margin-top: 10px;
+  border-top: 1px solid rgb(218, 218, 218);
+}
+section.full-box > div.end-side1 > div.grid3x1 {
+  width: 100%;
+  height: 240px;
+}
+
+/* ارتباط با ما */
+section.full-box > div.end-side1 > nav.grid3x1 > div.right-side {
+  display: inline-block;
+  width: 400px;
+  height: 180px;
+  vertical-align: top;
+}
+/* متن ارتباط با ما */
+section.full-box > div.end-side1 > nav.grid3x1 > div.right-side > p {
+  width: 400px;
+  height: 25px;
+  color: white;
+  font-size: 18px;
+  margin: 22px 0;
+  line-height: 5px;
+}
+/* باکس تلفن */
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.telephone-box {
+  width: 400px;
+  height: 25px;
+  line-height: 5px;
+}
+/* متن تلفن */
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.telephone-box
+  > p {
+  display: inline-block;
+  width: 40px;
+  height: 25px;
+  color: white;
+  font-size: 14px;
+  font-weight: 100;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.telephone-box
+  > span {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.telephone-box
+  > span
+  > a {
+  width: 200px;
+  height: 25px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* email-box */
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.email-box {
+  width: 400px;
+  height: 25px;
+}
+/* متن ایمیل */
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.email-box
+  > p {
+  display: inline-block;
+  width: 40px;
+  height: 25px;
+  color: white;
+  font-size: 14px;
+  font-weight: 100;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.email-box
+  > span {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.right-side
+  > div.email-box
+  > span
+  > a {
+  width: 200px;
+  height: 25px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* قسمت وسط سایت  */
+
+section.full-box > div.end-side1 > nav.grid3x1 > div.main-side {
+  display: inline-block;
+  width: 400px;
+  height: 180px;
+  vertical-align: top;
+}
+section.full-box > div.end-side1 > nav.grid3x1 > div.main-side > p {
+  width: 400px;
+  height: 25px;
+  color: white;
+  font-size: 18px;
+  margin: 22px 0;
+  line-height: 5px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.main-side
+  > div.social-logos {
+  width: 240px;
+  height: 30px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.main-side
+  > div.social-logos
+  > a.instagram {
+  padding-left: 30px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.main-side
+  > div.social-logos
+  > a.aparat {
+  padding-left: 30px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.main-side
+  > div.social-logos
+  > a.telegram {
+  padding-left: 30px;
+}
+
+/* دانلود اپلیکیشن ما از */
+
+section.full-box > div.end-side1 > nav.grid3x1 > div.left-side {
+  display: inline-block;
+  width: 390px;
+  height: 184px;
+  vertical-align: top;
+}
+section.full-box > div.end-side1 > nav.grid3x1 > div.left-side > p {
+  width: 200px;
+  height: 28px;
+  color: white;
+  font-size: 18px;
+  margin: 22px 0;
+  line-height: 5px;
+}
+section.full-box > div.end-side1 > nav.grid3x1 > div.left-side > div.logo-apps {
+  width: 340px;
+  height: 150px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.bazar {
+  display: inline-block;
+  width: 150px;
+  height: 48px;
+  background-color: white;
+  border-radius: 3px;
+  padding: 2px 30px;
+  margin-left: 15px;
+  margin-bottom: 15px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.bazar
+  > img {
+  width: 71px;
+  height: 38px;
+  padding-top: 7px;
+}
+
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.sibapp {
+  display: inline-block;
+  width: 150px;
+  height: 48px;
+  background-color: white;
+  border-radius: 3px;
+  padding: 2px 30px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.sibapp
+  > img {
+  width: 71px;
+  height: 38px;
+  padding-top: 7px;
+}
+
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.myket {
+  display: inline-block;
+  width: 150px;
+  height: 48px;
+  background-color: white;
+  border-radius: 3px;
+  padding: 2px 30px;
+}
+section.full-box
+  > div.end-side1
+  > nav.grid3x1
+  > div.left-side
+  > div.logo-apps
+  > a.myket
+  > img {
+  width: 71px;
+  height: 38px;
+  padding-top: 7px;
+}
+
+/* endside2 */
+
+section.full-box > div.end-side2 {
+  width: 100%;
+  height: 110px;
+  padding: 20px 0 0;
+  margin-top: 50px;
+  border-top: 1px solid rgb(218, 218, 218);
+}
+section.full-box > div.end-side2 > nav.grid2x1 {
+  width: 100%;
+  height: 90px;
+  position: relative;
+}
+
+section.full-box > div.end-side2 > nav.grid2x1 > div.right-side {
+  width: 500px;
+  height: 40px;
+}
+/* تکنوپی */
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technopay {
+  width: 120px;
+  height: 40px;
+  display: inline-block;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technopay
+  > a {
+  width: 120px;
+  height: 40px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technopay
+  > a
+  > img {
+  width: 120px;
+  height: 35px;
+}
+/* تکنوگولد */
+
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technogold {
+  width: 120px;
+  height: 40px;
+  margin-right: 150px;
+  margin-top: -43px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technogold
+  > a {
+  width: 120px;
+  height: 40px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technogold
+  > a
+  > img {
+  width: 120px;
+  height: 35px;
+}
+
+/* تکنواکسپرس */
+
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technoexpress {
+  width: 120px;
+  height: 40px;
+  margin-right: 300px;
+  margin-top: -37px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technoexpress
+  > a {
+  width: 120px;
+  height: 40px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.right-side
+  > div.logos
+  > div.technoexpress
+  > a
+  > img {
+  width: 120px;
+  height: 30px;
+}
+
+/* پایان قسمت راست از اندسایت2 */
+
+/* قسمت سمت چپی از اندسایت 2 */
+
+section.full-box > div.end-side2 > nav.grid2x1 > div.left-side {
+  width: 400px;
+  height: 76px;
+}
+section.full-box > div.end-side2 > nav.grid2x1 > div.left-side > div.namadha {
+  width: 400px;
+  height: 76px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.etemad {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: 310px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.etemad
+  > a
+  > img {
+  width: 75px;
+  height: 70px;
+  border-radius: 5px;
+}
+/* اتحادیه کشوری */
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.etehad {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: 230px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.etehad
+  > a
+  > img {
+  width: 75px;
+  height: 70px;
+  border-radius: 5px;
+}
+/* مجوز ها */
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.mojavez {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: 150px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.mojavez
+  > a
+  > img {
+  width: 75px;
+  height: 70px;
+  border-radius: 5px;
+}
+/* انجمن علمی */
+
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.elmi {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: 70px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.elmi
+  > a
+  > img {
+  width: 75px;
+  height: 70px;
+  border-radius: 5px;
+}
+/* ثبت علمی */
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.saman {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  top: 0;
+  left: -10px;
+}
+section.full-box
+  > div.end-side2
+  > nav.grid2x1
+  > div.left-side
+  > div.namadha
+  > div.saman
+  > a
+  > img {
+  background-color: white;
+  width: 75px;
+  height: 70px;
+  border-radius: 5px;
+}
+
+/* توضیحات نهایی */
+section.full-box > div.tozihat {
+  width: 100%;
+  height: 80px;
+  position: relative;
+}
+
+section.full-box > div.tozihat > div.box {
+  width: 100%;
+  height: 80px;
+}
+section.full-box > div.tozihat > div.box > span.date {
+  width: 80px;
+  height: 20px;
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0 0 0 12px;
+  position: absolute;
+  top: 70px;
+  right: 400px;
+}
+section.full-box > div.tozihat > div.box > p.p1 {
+  width: 380px;
+  height: 20px;
+  color: #ffffff;
+  font-size: 13px;
+  position: absolute;
+  top: 70px;
+  right: 480px;
+}

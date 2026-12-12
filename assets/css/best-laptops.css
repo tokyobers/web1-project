@@ -1,0 +1,82 @@
+section.best-laptop {
+  width: 100%;
+  height: 400px;
+  margin: 30px auto;
+  padding: 0 50px;
+  position: relative;
+}
+
+/* عنوان */
+section.best-laptop > h2 {
+  width: 100%;
+  font-size: 24px;
+  text-align: center;
+  position: absolute;
+  top: 40px;
+  right: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* UL */
+section.best-laptop > ul.laptops {
+  width: 1230px;
+  height: 240px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  position: absolute;
+  top: 130px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/* LI */
+section.best-laptop > ul.laptops > li {
+  width: 180px;
+  position: absolute;
+  top: 0;
+}
+
+/* تصاویر */
+section.best-laptop > ul.laptops > li > img {
+  width: 180px;
+  height: 180px;
+  display: block;
+}
+
+/* لینک ها */
+section.best-laptop > ul.laptops > li > a {
+  width: 180px;
+  height: 40px;
+  display: block;
+  font-size: 18px;
+  color: #000002;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+/* موقعیت هر LI */
+li.asus {
+  right: 0;
+}
+
+li.hp {
+  right: 210px;
+}
+
+li.macbook {
+  right: 420px;
+}
+
+li.lenova {
+  right: 630px;
+}
+
+li.acer {
+  right: 840px;
+}
+
+li.msi {
+  right: 1050px;
+}

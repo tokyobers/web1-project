@@ -1,0 +1,1183 @@
+section.home {
+  width: 1250px;
+  height: 815px;
+  /* margin-top: 50px;
+  margin-right: 40px; */
+  margin: 50px auto;
+  padding: 0 5px;
+}
+/* متن لوازم خانگی کل باکس*/
+section.home > h2 {
+  width: 1250px;
+  height: 50px;
+  text-align: right;
+  margin: 10px 0;
+  padding: 0 45px 16px 0;
+}
+/*  متن لوازم خانگی*/
+section.home > h2 > span.text-22px {
+  width: 96px;
+  height: 35px;
+  color: #000002;
+  font-size: 22px;
+  font-weight: 600;
+}
+/* متن خانه و اشپزخانه */
+section.home > h2 > span.text-18px {
+  width: 98px;
+  height: 28px;
+  color: #000511;
+  font-size: 18px;
+  font-weight: 100;
+}
+section.home > div.fullbox {
+  text-align: right;
+  font-size: 0;
+  padding: 15px 0;
+}
+section.home > div.fullbox > ul.grid-full-border {
+  width: 100%;
+  height: 765px;
+  list-style: none;
+  font-size: 0;
+  margin: 0;
+  padding: 0;
+  letter-spacing: 0;
+}
+section.home > div.fullbox > ul.grid-full-border > div.item1-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  vertical-align: top;
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item1-full-box
+  > div.item1-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item1-full-box
+  > div.item1-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item1-full-box
+  > div.item1-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item1-full-box
+  > div.item1-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item1-full-box
+  > div.item1-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* جاروبرقی */
+section.home > div.fullbox > ul.grid-full-border > div.item2-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item2-full-box
+  > div.item2-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item2-full-box
+  > div.item2-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item2-full-box
+  > div.item2-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item2-full-box
+  > div.item2-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item2-full-box
+  > div.item2-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+/* ابمیوه گیری */
+section.home > div.fullbox > ul.grid-full-border > div.item3-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item3-full-box
+  > div.item3-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item3-full-box
+  > div.item3-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item3-full-box
+  > div.item3-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item3-full-box
+  > div.item3-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item3-full-box
+  > div.item3-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* کولرگازی */
+section.home > div.fullbox > ul.grid-full-border > div.item4-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item4-full-box
+  > div.item4-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item4-full-box
+  > div.item4-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item4-full-box
+  > div.item4-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item4-full-box
+  > div.item4-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item4-full-box
+  > div.item4-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* چای ساز */
+section.home > div.fullbox > ul.grid-full-border > div.item5-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item5-full-box
+  > div.item5-inset-box {
+  width: 100%;
+  height: 232px;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item5-full-box
+  > div.item5-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item5-full-box
+  > div.item5-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item5-full-box
+  > div.item5-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item5-full-box
+  > div.item5-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* اتو */
+section.home > div.fullbox > ul.grid-full-border > div.item6-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item6-full-box
+  > div.item6-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item6-full-box
+  > div.item6-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item6-full-box
+  > div.item6-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item6-full-box
+  > div.item6-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item6-full-box
+  > div.item6-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* پلوپز */
+section.home > div.fullbox > ul.grid-full-border > div.item7-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item7-full-box
+  > div.item7-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item7-full-box
+  > div.item7-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item7-full-box
+  > div.item7-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item7-full-box
+  > div.item7-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item7-full-box
+  > div.item7-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* مایکرویو */
+section.home > div.fullbox > ul.grid-full-border > div.item8-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item8-full-box
+  > div.item8-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item8-full-box
+  > div.item8-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item8-full-box
+  > div.item8-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item8-full-box
+  > div.item8-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item8-full-box
+  > div.item8-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+/* یخچال */
+section.home > div.fullbox > ul.grid-full-border > div.item9-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item9-full-box
+  > div.item9-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item9-full-box
+  > div.item9-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item9-full-box
+  > div.item9-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item9-full-box
+  > div.item9-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item9-full-box
+  > div.item9-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* قهوه ساز */
+section.home > div.fullbox > ul.grid-full-border > div.item10-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item10-full-box
+  > div.item10-inset-box {
+  width: 100%;
+  height: 232px;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item10-full-box
+  > div.item10-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item10-full-box
+  > div.item10-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item10-full-box
+  > div.item10-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item10-full-box
+  > div.item10-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* چرخ گوشت */
+section.home > div.fullbox > ul.grid-full-border > div.item11-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item11-full-box
+  > div.item11-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item11-full-box
+  > div.item11-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item11-full-box
+  > div.item11-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item11-full-box
+  > div.item11-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item11-full-box
+  > div.item11-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+/* ظرفشویی */
+section.home > div.fullbox > ul.grid-full-border > div.item12-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item12-full-box
+  > div.item12-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item12-full-box
+  > div.item12-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item12-full-box
+  > div.item12-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item12-full-box
+  > div.item12-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item12-full-box
+  > div.item12-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+/* سشوار */
+section.home > div.fullbox > ul.grid-full-border > div.item13-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item13-full-box
+  > div.item13-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item13-full-box
+  > div.item13-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item13-full-box
+  > div.item13-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item13-full-box
+  > div.item13-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item13-full-box
+  > div.item13-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}
+
+/* لباسشویی */
+section.home > div.fullbox > ul.grid-full-border > div.item14-full-box {
+  width: 232px;
+  height: 232px;
+  display: inline-block;
+  width: 20%;
+  box-sizing: border-box;
+  vertical-align: top;
+  font-size: 16px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item14-full-box
+  > div.item14-inset-box {
+  width: 100%;
+  height: 232px;
+  border-left: 1px solid #e5e5e5;
+  padding: 30px 45px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item14-full-box
+  > div.item14-inset-box
+  > li.bg-blue-overflow-hidden {
+  width: 156px;
+  height: 156px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item14-full-box
+  > div.item14-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.photo
+  > img {
+  width: 156px;
+  height: 156px;
+  display: inline-block;
+  border-radius: 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item14-full-box
+  > div.item14-inset-box
+  > li.bg-blue-overflow-hidden
+  > a
+  > div.text
+  > p {
+  width: 156px;
+  height: 40px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  padding: 8px 0;
+  background: rgba(27 53 112);
+  transition: 300ms;
+  border-radius: 0 0 8px 8px;
+}
+section.home
+  > div.fullbox
+  > ul.grid-full-border
+  > div.item14-full-box
+  > div.item14-inset-box
+  > li.bg-blue-overflow-hidden:hover
+  > a
+  > div.text
+  > p {
+  opacity: 1;
+}

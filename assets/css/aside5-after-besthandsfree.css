@@ -1,0 +1,32 @@
+section.asidebar5 {
+  width: 100%;
+  height: 190px;
+  /* margin-top: 150px; */
+  padding: 0 50px;
+  position: relative;
+}
+
+section.asidebar5 > div.photos {
+  width: 100%;
+  height: 190px;
+  position: relative;
+}
+
+section.asidebar5 > div.photos > div.box1 > a > img {
+  width: calc(50% - 10px);
+  height: 190px;
+  border-radius: 18px;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+section.asidebar5 > div.photos > div.box2 > a > img {
+  width: calc(50% - 10px);
+  height: 190px;
+  border-radius: 18px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}

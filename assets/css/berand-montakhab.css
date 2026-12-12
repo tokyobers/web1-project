@@ -1,0 +1,223 @@
+section.brand-montakhab {
+  width: 1260px;
+  height: 140px;
+  position: relative;
+  margin: 50px auto;
+  padding: 0 1px;
+  border: 1px solid #969391;
+  background-color: rgb(255, 255, 255);
+
+  border-radius: 20px;
+}
+section.brand-montakhab > div.colorbox {
+  width: 214px;
+  height: 138px;
+  padding: 32px 35px 26px;
+  background: linear-gradient(-45deg, #032670, #06b6d4);
+  border-radius: 0 20px 20px 0;
+}
+/* svg */
+section.brand-montakhab > div.colorbox > svg {
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  top: 35px;
+  right: 90px;
+}
+section.brand-montakhab > div.colorbox > p.textinbox {
+  width: 150px;
+  height: 24px;
+  position: absolute;
+  top: 70px;
+  right: 35px;
+  font-size: 22px;
+  color: white;
+}
+
+/* خط جدا کننده */
+section.brand-montakhab > div.box1::after {
+  content: "";
+  position: absolute;
+  right: 290px;
+  top: 120px;
+  width: 1px;
+  height: 70%;
+}
+section.brand-montakhab > div.products {
+  width: 1030px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: 220px;
+}
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.haylo ::before {
+  content: "";
+  position: absolute;
+  right: 30px;
+  top: 25px;
+  width: 1px;
+  height: 90px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* HAYLO */
+section.brand-montakhab > div.products > div.haylo {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: 5px;
+}
+section.brand-montakhab > div.products > div.haylo > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 40px;
+}
+
+/* lg */
+
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.lg ::before {
+  content: "";
+  position: absolute;
+  right: 190px;
+  top: 25px;
+  width: 1px;
+  height: 90px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* lg */
+section.brand-montakhab > div.products > div.lg {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: 4px;
+}
+section.brand-montakhab > div.products > div.lg > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 210px;
+}
+/* <!-- تیپی لینک --> */
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.tp-link ::before {
+  content: "";
+  position: absolute;
+  right: 370px;
+  top: 25px;
+  width: 1px;
+  height: 90px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* tp-link */
+section.brand-montakhab > div.products > div.tp-link {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: -2px;
+}
+section.brand-montakhab > div.products > div.tp-link > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 390px;
+}
+/* <!-- اس پی --> */
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.sp ::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 90px;
+  right: 550px;
+  top: 25px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* sp */
+section.brand-montakhab > div.products > div.sp {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: -4px;
+}
+section.brand-montakhab > div.products > div.sp > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 570px;
+}
+
+/* <!-- انرجیزر --> */
+
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.energizer ::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 90px;
+  right: 730px;
+  top: 25px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* انرجیزر */
+section.brand-montakhab > div.products > div.energizer {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: -11px;
+}
+section.brand-montakhab > div.products > div.energizer > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 750px;
+}
+/* <!-- بییم --> */
+/* خط جدا کننده */
+section.brand-montakhab > div.products > div.beem ::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 90px;
+  right: 910px;
+  top: 25px;
+  background-color: rgb(180, 180, 180);
+}
+
+/* beem*/
+section.brand-montakhab > div.products > div.beem {
+  width: 180px;
+  height: 138px;
+  position: absolute;
+  top: 0;
+  right: -11px;
+}
+section.brand-montakhab > div.products > div.beem > a > img {
+  width: 116px;
+  height: 88px;
+  position: absolute;
+  margin: 0 auto;
+  top: 20px;
+  right: 920px;
+}

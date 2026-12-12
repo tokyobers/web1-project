@@ -1,0 +1,13 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: YekanBakh-Regular;
+  /* outline: 1px solid red; */
+}
+@font-face {
+  font-family: YekanBakh-Regular;
+  src: url(../fonts/Dana-Medium-B35_tjYA.woff2);
+}

@@ -1,0 +1,85 @@
+section.best-mobile {
+  width: 100%;
+  height: 400px;
+  margin: 30px auto;
+  padding: 0 50px;
+  position: relative;
+}
+
+/* عنوان */
+section.best-mobile > h2 {
+  width: 100%;
+  height: 40px;
+  font-size: 24px;
+  color: #000002;
+  text-align: center;
+  position: absolute;
+  top: 40px;
+  right: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* UL */
+section.best-mobile > ul.phones {
+  width: 1080px;
+  height: 240px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  position: absolute;
+  top: 130px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* LI */
+section.best-mobile > ul.phones > li {
+  width: 180px;
+  position: absolute;
+  top: 0;
+}
+
+/* تصاویر */
+section.best-mobile > ul.phones > li > img {
+  width: 180px;
+  height: 180px;
+  display: block;
+}
+
+/* لینک ها */
+section.best-mobile > ul.phones > li > a {
+  width: 180px;
+  height: 40px;
+  display: block;
+  font-size: 18px;
+  color: #000002;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+/* سامسونگ */
+li.sumsung {
+  right: 0;
+}
+
+/* Poco */
+li.poco {
+  right: 225px;
+}
+
+/* iPhone */
+li.iphone {
+  right: 450px;
+}
+
+/* Honor */
+li.honor {
+  right: 675px;
+}
+
+/* Xiaomi */
+li.xiaomi {
+  right: 900px;
+}

@@ -1,0 +1,605 @@
+section.techno-time {
+  width: 1300px;
+  height: 490px;
+  margin: 50px auto;
+  padding: 0 50px;
+  position: relative;
+}
+section.techno-time > div.landing-background {
+  width: 100%;
+}
+/* کادر قرمز */
+section.techno-time > div.landing-background > img {
+  width: fit-content;
+}
+/* متن تکنوتام تو هیدر کادر قرمز */
+section.techno-time > div.landing-background > div.topside > h3 {
+  width: 200px;
+  height: 50px;
+  padding: 15px 50px;
+  font-size: 18px;
+  font-weight: 400;
+  color: white;
+  text-align: right;
+  position: absolute;
+  top: 0;
+}
+/* عکس اتش کنار تکنوتام  */
+section.techno-time > div.landing-background > div.topside > img {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 15px;
+  right: 70px;
+}
+/* اولین باکس از سمت راست */
+
+section.techno-time > div.first-techno-time {
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  display: inline-block;
+  position: absolute;
+  top: 60px;
+  right: 60px;
+  border-radius: 0.5rem;
+}
+/* عکس ساعت */
+section.techno-time > div.first-techno-time > a > img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  margin: 0 auto;
+  top: 30px;
+  right: 50px;
+}
+/* متن خاکستری بالا */
+section.techno-time > div.first-techno-time > span {
+  width: 65px;
+  height: 18px;
+  font-size: 12px;
+  background-color: #393939;
+  color: white;
+  padding: 0 10px;
+  border-radius: 0.5rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+/* توضیحات راجب ساعت */
+section.techno-time > div.first-techno-time > div.inside-box-text1 {
+  width: 270px;
+  height: 40px;
+  position: absolute;
+  top: 250px;
+  right: 15px;
+}
+/* متن داخل لینک */
+section.techno-time > div.first-techno-time > div.inside-box-text1 > a {
+  width: 270px;
+  height: 40px;
+  color: #000002;
+  font-size: 12px;
+  text-align: right;
+}
+/*  قیمت ها */
+section.techno-time > div.first-techno-time > div.price-box1 {
+  width: 270px;
+  height: 60px;
+  position: absolute;
+  top: 300px;
+  left: 50px;
+  text-align: left;
+  /* padding: 0  5px 0 0; */
+}
+/* قیمت تخفیفی*/
+section.techno-time > div.first-techno-time > div.price-box1 > p .off-price1 {
+  width: 60px;
+  height: 20px;
+  color: #161616;
+  font-size: 15px;
+}
+/* قیمت اصلی */
+section.techno-time > div.first-techno-time > div.price-box1 > del.main-price1 {
+  width: 60px;
+  height: 20px;
+  color: #9c9d9e;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+/* کلمه تومان کنار قیمت */
+section.techno-time
+  > div.first-techno-time
+  > div.price-box1
+  > span.text-price1 {
+  width: 21px;
+  height: 16px;
+  font-size: 10px;
+  color: #8d8d8d;
+  position: absolute;
+  top: 3px;
+  left: -25px;
+}
+/* خط جدا کننده */
+section.techno-time > div.first-techno-time > div.price-box1 > span.line1 > hr {
+  width: 270px;
+  position: absolute;
+  right: 30px;
+}
+/* باکس قرمز رنگ تخفیف */
+section.techno-time > div.first-techno-time > div.red-off-box1 {
+  width: 30px;
+  height: 19px;
+  background-color: #a2191f;
+  border-radius: 3px;
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  padding: 0 4px;
+  color: white;
+  font: 12px;
+}
+/* زمان ها و قسمت پایینی باکس */
+section.techno-time > div.first-techno-time > div.time1 > p.text-time1 {
+  width: 84px;
+  height: 20px;
+  color: #525252;
+  font-size: 12px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+  padding: 0 5px;
+}
+/* ایکون تایمر */
+
+section.techno-time
+  > div.first-techno-time
+  > div.time1
+  > p.text-time1
+  > svg.timer-icon1 {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  bottom: 3px;
+  right: -15px;
+}
+/* تایم معکوس */
+section.techno-time > div.first-techno-time > div.time1 > p.time-nummber1 {
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  bottom: 10px;
+  left: 35px;
+  color: #a2191f;
+  text-align: center;
+}
+
+/* باکس دوم اپل واچ */
+section.techno-time > div.second-techno-time {
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  display: inline-block;
+  position: absolute;
+  top: 60px;
+  right: 365px;
+  border-radius: 0.5rem;
+}
+/* عکس ساعت */
+section.techno-time > div.second-techno-time > a > img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  margin: 0 auto;
+  top: 30px;
+  right: 50px;
+}
+/* متن خاکستری بالا */
+section.techno-time > div.second-techno-time > span {
+  width: 65px;
+  height: 18px;
+  font-size: 12px;
+  background-color: #393939;
+  color: white;
+  padding: 0 10px;
+  border-radius: 0.5rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+/* توضیحات راجب ساعت */
+section.techno-time > div.second-techno-time > div.inside-box-text2 {
+  width: 270px;
+  height: 40px;
+  position: absolute;
+  top: 250px;
+  right: 15px;
+}
+/* متن داخل لینک */
+section.techno-time > div.second-techno-time > div.inside-box-text2 > a {
+  width: 270px;
+  height: 40px;
+  color: #000002;
+  font-size: 12px;
+  text-align: right;
+}
+/*  قیمت ها */
+section.techno-time > div.second-techno-time > div.price-box2 {
+  width: 270px;
+  height: 60px;
+  position: absolute;
+  top: 300px;
+  left: 50px;
+  text-align: left;
+  /* padding: 0  5px 0 0; */
+}
+/* قیمت تخفیفی*/
+section.techno-time > div.second-techno-time > div.price-box2 > p .off-price2 {
+  width: 60px;
+  height: 20px;
+  color: #161616;
+  font-size: 15px;
+}
+/* قیمت اصلی */
+section.techno-time
+  > div.second-techno-time
+  > div.price-box2
+  > del.main-price2 {
+  width: 60px;
+  height: 20px;
+  color: #9c9d9e;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+/* کلمه تومان کنار قیمت */
+section.techno-time
+  > div.second-techno-time
+  > div.price-box2
+  > span.text-price2 {
+  width: 21px;
+  height: 16px;
+  font-size: 10px;
+  color: #8d8d8d;
+  position: absolute;
+  top: 3px;
+  left: -25px;
+}
+/* خط جدا کننده */
+section.techno-time
+  > div.second-techno-time
+  > div.price-box2
+  > span.line2
+  > hr {
+  width: 270px;
+  position: absolute;
+  right: 30px;
+}
+/* باکس قرمز رنگ تخفیف */
+section.techno-time > div.second-techno-time > div.red-off-box2 {
+  width: 30px;
+  height: 19px;
+  background-color: #a2191f;
+  border-radius: 3px;
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  padding: 0 4px;
+  color: white;
+  font: 12px;
+}
+/* زمان ها و قسمت پایینی باکس */
+section.techno-time > div.second-techno-time > div.time2 > p.text-time2 {
+  width: 84px;
+  height: 20px;
+  color: #525252;
+  font-size: 12px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+  padding: 0 5px;
+}
+/* ایکون تایمر */
+
+section.techno-time
+  > div.second-techno-time
+  > div.time2
+  > p.text-time2
+  > svg.timer-icon2 {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  bottom: 3px;
+  right: -15px;
+}
+/* تایم معکوس */
+section.techno-time > div.second-techno-time > div.time2 > p.time-nummber2 {
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  bottom: 10px;
+  left: 35px;
+  color: #a2191f;
+  text-align: center;
+}
+
+/* مبدل لایتنینگ */
+section.techno-time > div.third-techno-time {
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  display: inline-block;
+  position: absolute;
+  top: 60px;
+  right: 670px;
+  border-radius: 0.5rem;
+}
+/* عکس ساعت */
+section.techno-time > div.third-techno-time > a > img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  margin: 0 auto;
+  top: 30px;
+  right: 50px;
+}
+/* متن خاکستری بالا */
+section.techno-time > div.third-techno-time > span {
+  width: 65px;
+  height: 18px;
+  font-size: 12px;
+  background-color: #393939;
+  color: white;
+  padding: 0 10px;
+  border-radius: 0.5rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+/* توضیحات راجب ساعت */
+section.techno-time > div.third-techno-time > div.inside-box-text3 {
+  width: 270px;
+  height: 40px;
+  position: absolute;
+  top: 250px;
+  right: 15px;
+}
+/* متن داخل لینک */
+section.techno-time > div.third-techno-time > div.inside-box-text3 > a {
+  width: 270px;
+  height: 40px;
+  color: #000002;
+  font-size: 12px;
+  text-align: right;
+}
+/*  قیمت ها */
+section.techno-time > div.third-techno-time > div.price-box3 {
+  width: 270px;
+  height: 60px;
+  position: absolute;
+  top: 300px;
+  left: 50px;
+  text-align: left;
+  /* padding: 0  5px 0 0; */
+}
+/* قیمت تخفیفی*/
+section.techno-time > div.third-techno-time > div.price-box3 > p .off-price3 {
+  width: 60px;
+  height: 20px;
+  color: #161616;
+  font-size: 15px;
+}
+/* قیمت اصلی */
+section.techno-time > div.third-techno-time > div.price-box3 > del.main-price3 {
+  width: 60px;
+  height: 20px;
+  color: #9c9d9e;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+/* کلمه تومان کنار قیمت */
+section.techno-time
+  > div.third-techno-time
+  > div.price-box3
+  > span.text-price3 {
+  width: 21px;
+  height: 16px;
+  font-size: 10px;
+  color: #8d8d8d;
+  position: absolute;
+  top: 3px;
+  left: -25px;
+}
+/* خط جدا کننده */
+section.techno-time > div.third-techno-time > div.price-box3 > span.line3 > hr {
+  width: 270px;
+  position: absolute;
+  right: 30px;
+}
+/* باکس قرمز رنگ تخفیف */
+section.techno-time > div.third-techno-time > div.red-off-box3 {
+  width: 35px;
+  height: 19px;
+  background-color: #a2191f;
+  border-radius: 3px;
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  padding: 0 3px;
+  color: white;
+  font: 12px;
+}
+/* زمان ها و قسمت پایینی باکس */
+section.techno-time > div.third-techno-time > div.time3 > p.text-time3 {
+  width: 84px;
+  height: 20px;
+  color: #525252;
+  font-size: 12px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+  padding: 0 5px;
+}
+/* ایکون تایمر */
+
+section.techno-time
+  > div.third-techno-time
+  > div.time3
+  > p.text-time3
+  > svg.timer-icon3 {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  bottom: 3px;
+  right: -15px;
+}
+/* تایم معکوس */
+section.techno-time > div.third-techno-time > div.time3 > p.time-nummber3 {
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  bottom: 10px;
+  left: 35px;
+  color: #a2191f;
+  text-align: center;
+}
+/* شارژر سامسونگ */
+
+section.techno-time > div.forth-techno-time {
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  display: inline-block;
+  position: absolute;
+  top: 60px;
+  right: 975px;
+  border-radius: 0.5rem;
+}
+/* عکس ساعت */
+section.techno-time > div.forth-techno-time > a > img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  margin: 0 auto;
+  top: 30px;
+  right: 50px;
+}
+/* متن خاکستری بالا */
+section.techno-time > div.forth-techno-time > span {
+  width: 65px;
+  height: 18px;
+  font-size: 12px;
+  background-color: #393939;
+  color: white;
+  padding: 0 10px;
+  border-radius: 0.5rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+/* توضیحات راجب ساعت */
+section.techno-time > div.forth-techno-time > div.inside-box-text4 {
+  width: 270px;
+  height: 40px;
+  position: absolute;
+  top: 250px;
+  right: 15px;
+}
+/* متن داخل لینک */
+section.techno-time > div.forth-techno-time > div.inside-box-text4 > a {
+  width: 270px;
+  height: 40px;
+  color: #000002;
+  font-size: 12px;
+  text-align: right;
+}
+/*  قیمت ها */
+section.techno-time > div.forth-techno-time > div.price-box4 {
+  width: 270px;
+  height: 60px;
+  position: absolute;
+  top: 300px;
+  left: 50px;
+  text-align: left;
+  /* padding: 0  5px 0 0; */
+}
+/* قیمت تخفیفی*/
+section.techno-time > div.forth-techno-time > div.price-box4 > p .off-price4 {
+  width: 60px;
+  height: 20px;
+  color: #161616;
+  font-size: 15px;
+}
+/* قیمت اصلی */
+section.techno-time > div.forth-techno-time > div.price-box4 > del.main-price4 {
+  width: 60px;
+  height: 20px;
+  color: #9c9d9e;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+/* کلمه تومان کنار قیمت */
+section.techno-time
+  > div.forth-techno-time
+  > div.price-box4
+  > span.text-price4 {
+  width: 21px;
+  height: 16px;
+  font-size: 10px;
+  color: #8d8d8d;
+  position: absolute;
+  top: 3px;
+  left: -25px;
+}
+/* خط جدا کننده */
+section.techno-time > div.forth-techno-time > div.price-box4 > span.line4 > hr {
+  width: 270px;
+  position: absolute;
+  right: 30px;
+}
+/* باکس قرمز رنگ تخفیف */
+section.techno-time > div.forth-techno-time > div.red-off-box4 {
+  width: 35px;
+  height: 19px;
+  background-color: #a2191f;
+  border-radius: 3px;
+  position: absolute;
+  bottom: 80px;
+  right: 15px;
+  padding: 0 3px;
+  color: white;
+  font: 12px;
+}
+/* زمان ها و قسمت پایینی باکس */
+section.techno-time > div.forth-techno-time > div.time4 > p.text-time4 {
+  width: 84px;
+  height: 20px;
+  color: #525252;
+  font-size: 12px;
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+  padding: 0 5px;
+}
+/* ایکون تایمر */
+
+section.techno-time
+  > div.forth-techno-time
+  > div.time4
+  > p.text-time4
+  > svg.timer-icon4 {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  bottom: 3px;
+  right: -15px;
+}
+/* تایم معکوس */
+section.techno-time > div.forth-techno-time > div.time4 > p.time-nummber4 {
+  width: 50px;
+  height: 30px;
+  position: absolute;
+  bottom: 10px;
+  left: 35px;
+  color: #a2191f;
+  text-align: center;
+}

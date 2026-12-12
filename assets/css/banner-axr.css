@@ -1,0 +1,131 @@
+section.banner-axr {
+  width: 1250px;
+  height: 356px;
+  position: relative;
+  /* margin-top: 50px;
+  margin-right: 40px; */
+  padding: 32px 0 0 0;
+  border: 1px solid #7a7a7a;
+  border-radius: 20px;
+  margin: 50px auto;
+}
+section.banner-axr > div.box1 > div.top-text > h2 {
+  width: 1200px;
+  height: 53px;
+  text-align: right;
+  margin: 5px 10px;
+  font-size: 22px;
+  font-weight: 100;
+  color: rgb(0, 0, 0);
+  padding: 5px 30px 0 0;
+}
+section.banner-axr > div.box1 > div.hyperos > a > img {
+  width: 250px;
+  height: 140px;
+  display: inline-block;
+  margin-top: 10px;
+  position: absolute;
+  top: 120px;
+  right: 40px;
+}
+section.banner-axr > div.box1 > div.hyperos > div.hyperos-text {
+  width: 250px;
+  height: 60px;
+  background-color: #333333;
+  padding: 12px 16px 12px 52px;
+  border-radius: 0 0 10px 10px;
+  line-height: 18px;
+  position: absolute;
+  top: 270px;
+  right: 40px;
+}
+section.banner-axr > div.box1 > div.hyperos > div.hyperos-text > a {
+  width: 152px;
+  height: 38px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+
+section.banner-axr > div.box2 > div.i2027 > a > img {
+  width: 250px;
+  height: 140px;
+  display: inline-block;
+  margin-top: 10px;
+  position: absolute;
+  top: 120px;
+  right: 350px;
+}
+section.banner-axr > div.box2 > div.i2027 > div.i2027-text {
+  width: 250px;
+  height: 60px;
+  background-color: #333333;
+  padding: 12px 16px 12px 52px;
+  border-radius: 0 0 10px 10px;
+  line-height: 18px;
+  position: absolute;
+  top: 270px;
+  right: 350px;
+}
+section.banner-axr > div.box2 > div.i2027 > div.i2027-text > a {
+  width: 152px;
+  height: 38px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+
+section.banner-axr > div.box3 > div.oneui9 > a > img {
+  width: 250px;
+  height: 140px;
+  display: inline-block;
+  margin-top: 10px;
+  position: absolute;
+  top: 120px;
+  right: 670px;
+}
+section.banner-axr > div.box3 > div.oneui9 > div.oneui9-text {
+  width: 250px;
+  height: 60px;
+  background-color: #333333;
+  padding: 12px 16px 12px 52px;
+  border-radius: 0 0 10px 10px;
+  line-height: 18px;
+  position: absolute;
+  top: 270px;
+  right: 670px;
+}
+section.banner-axr > div.box3 > div.oneui9 > div.oneui9-text > a {
+  width: 152px;
+  height: 38px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+
+section.banner-axr > div.box4 > div.iphone18 > a > img {
+  width: 250px;
+  height: 140px;
+  display: inline-block;
+  margin-top: 10px;
+  position: absolute;
+  top: 120px;
+  right: 990px;
+}
+section.banner-axr > div.box4> div.iphone18 > div.iphone18-text {
+  width: 250px;
+  height: 60px;
+  background-color: #333333;
+  padding: 12px 16px 12px 52px;
+  border-radius: 0 0 10px 10px;
+  line-height: 18px;
+  position: absolute;
+  top: 270px;
+  right: 990px;
+}
+section.banner-axr > div.box4 > div.iphone18 > div.iphone18-text > a {
+  width: 152px;
+  height: 38px;
+  color: #ffffff;
+  font-size: 13px;
+}

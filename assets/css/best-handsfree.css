@@ -1,0 +1,115 @@
+
+section.best-handsfree {
+  width: 100%;
+  height: 440px;
+  padding: 0 50px;
+  position: relative;
+  margin: 0 auto;
+}
+
+/* عنوان اصلی */
+section.best-handsfree > h2 {
+  width: 100%;
+  height: 40px;
+  font-size: 24px;
+  color: #000002;
+  text-align: center;
+  position: absolute;
+  top: 40px;
+  right: 0;
+  margin: 0;
+}
+
+/* لیست اصلی */
+section.best-handsfree > ul.handsfree {
+  width: 100%;
+  height: 240px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  position: relative;
+  top: 130px;
+}
+
+/* تنظیم مشترک عکس‌ها */
+section.best-handsfree > ul.handsfree > li > img {
+  width: 180px;
+  height: 180px;
+  position: absolute;
+  top: 0;
+}
+
+/* تنظیم مشترک لینک‌ها */
+section.best-handsfree > ul.handsfree > li > a {
+  height: 40px;
+  display: inline-block;
+  font-size: 18px;
+  color: #000002;
+  text-align: center;
+  text-decoration: none;
+  position: absolute;
+  top: 190px;
+}
+
+/* تصویر اول */
+li.qcy > img {
+  right: 0;
+}
+li.qcy > a {
+  width: 180px;
+  right: 0;
+}
+
+/* تصویر دوم */
+li.haylo > img {
+  right: 210px;
+}
+li.haylo > a {
+  width: 180px;
+  right: 210px;
+}
+
+/* تصویر سوم */
+li.xiaomi > img {
+  right: 420px;
+}
+li.xiaomi > a {
+  width: 180px;
+  right: 420px;
+}
+
+/* تصویر چهارم */
+li.apple > img {
+  right: 630px;
+}
+li.apple > a {
+  width: 180px;
+  right: 630px;
+}
+
+/* تصویر پنجم */
+li.sumsung > img {
+  right: 840px;
+}
+li.sumsung > a {
+  width: 180px;
+  right: 840px;
+}
+
+/* تصویر ششم */
+li.huawei > img {
+  right: 1050px;
+}
+li.huawei > a {
+  width: 180px;
+  right: 1050px;
+}
+
+/* تصویر هفتم */
+li.ancer > img {
+  right: 1260px;
+}
+li.ancer > a {
+  width: 180px;
+  right: 1260px;
+}

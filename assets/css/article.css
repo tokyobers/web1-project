@@ -1,0 +1,58 @@
+article.article-box {
+  display: block;
+  width: 1300px;
+  height: 380px;
+  padding: 40px 0 0;
+  margin: 70px auto;
+  border-top: 1px solid #e6ddddb2;
+  position: relative;
+}
+article.article-box > div.product-article {
+  width: 1300px;
+  height: 300px;
+}
+article.article-box > div.product-article > h1 {
+  width: 1300px;
+  height: 40px;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 400;
+}
+article.article-box > div.product-article > p.p1 {
+  width: 1300px;
+  height: 70px;
+  color: #5f5f5f;
+  font-size: 14px;
+  padding-top: 5px;
+  line-height: 35px;
+  margin-bottom: 5px;
+}
+article.article-box > div.product-article > strong {
+  width: 48px;
+  height: 21px;
+  color: #5f5f5f;
+  font-size: 14px;
+}
+article.article-box > div.product-article > p.p2 {
+  width: 1300px;
+  height: 70px;
+  color: #5f5f5f;
+  font-size: 14px;
+  padding-top: 5px;
+  line-height: 35px;
+}
+article.article-box > div.product-article > h2 {
+  width: 1300px;
+  height: 40px;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 400;
+}
+article.article-box > div.product-article > p.p3 {
+  width: 1300px;
+  height: 142px;
+  color: #5f5f5f;
+  font-size: 14px;
+  padding-top: 5px;
+  line-height: 35px;
+}

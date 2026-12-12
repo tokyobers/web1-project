@@ -1,0 +1,80 @@
+
+section.storyline {
+  width: 100%;
+  height: 200px;
+  margin-top: 250px;
+  padding: 10px 50px;
+  position: relative;
+}
+/* تنظیم مشترک تمام آیتم‌ها */
+section.storyline > div {
+  width: 128px;
+  height: 180px;
+  position: absolute;
+  top: 10px;
+}
+
+/* تنظیم مشترک لینک */
+section.storyline > div > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* تنظیم مشترک تصاویر */
+section.storyline > div > a > img {
+  width: 112px;
+  height: 112px;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid gray;
+  outline: 2px solid #14a0de;
+  outline-offset: 4px;
+  position: absolute;
+  top: 0;
+  right: 8px;
+  transition: 200ms;
+}
+
+/* افکت هاور */
+section.storyline > div > a > img:hover {
+  border: 4px solid #14a0de;
+}
+
+/* تنظیم عنوان ها */
+section.storyline > div > a > h3 {
+  width: 128px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 15px;
+  color: rgb(27 53 112);
+  position: absolute;
+  top: 125px;
+  right: 0;
+  margin: 0;
+}
+
+section.storyline > div.fifa {
+  right: calc(50% + 436px);
+}
+
+section.storyline > div.ps5 {
+  right: calc(50% + 236px);
+}
+
+section.storyline > div.s25 {
+  right: calc(50% + 36px);
+}
+
+section.storyline > div.cooler {
+  right: calc(50% - 164px);
+}
+
+section.storyline > div.i17 {
+  right: calc(50% - 364px);
+}
+
+section.storyline > div.auto {
+  right: calc(50% - 564px);
+}
